@@ -2,7 +2,7 @@
 
 [[package]]
 name = "qa-test-library"
-version = "0.1.38"
+version = "0.1.39"
 description = "QA test fixture: simple Python library for agent-coder integration tests"
 optional = false
 python-versions = "^3.11"
@@ -14,7 +14,7 @@ develop = false
 type = "git"
 url = "https://github.com/L337-ai/qa-test-library.git"
 reference = "main"
-resolved_reference = "83082924042960550b0b96c236e24059d44500bb"
+resolved_reference = "77dda5f2511e8a1b26d9170d7e13a1263a8667cf"
 
 [metadata]
 lock-version = "2.1"
